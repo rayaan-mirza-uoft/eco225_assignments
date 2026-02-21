@@ -1,0 +1,37 @@
+[
+    {
+        "country":"Canada",
+        "year":2024,
+        "gdp":2.1,
+        "unemployment":5.4,
+        "inflation":3.9
+    },
+    {
+        "country":"USA",
+        "year":2024,
+        "gdp":2.6,
+        "unemployment":3.8,
+        "inflation":3.2
+    },
+    {
+        "country":"UK",
+        "year":2024,
+        "gdp":1.4,
+        "unemployment":4.2,
+        "inflation":4.7
+    },
+    {
+        "country":"Germany",
+        "year":2024,
+        "gdp":0.8,
+        "unemployment":3.1,
+        "inflation":2.8
+    },
+    {
+        "country":"Japan",
+        "year":2024,
+        "gdp":1.0,
+        "unemployment":2.6,
+        "inflation":2.3
+    }
+]
